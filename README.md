@@ -7,7 +7,7 @@
 
 ###
 
-<p align="left">I'm a beginner in the world of coding, currently focusing on learning **Laravel** and improving my skills in web development.  <br><br>I believe that learning to code is like building with LEGO — it might be tricky at first, but with patience and creativity, you can build something amazing.  <br><br>📚 I'm currently learning : <br>- Laravel and Bootstrap Framework<br>- PHP, HTML, CSS, and JavaScript<br>- How to write clean and maintainable code<br>🎯 Goals: <br>- Build my first complete web application<br>- Improve my problem-solving skills<br>- Collaborate on open-source projects</p>
+<p align="left">I'm an Informatics Engineering student and passionate developer, currently focusing on **Web and Mobile Development** using **Laravel** and **Flutter**.  <br><br>I believe that learning to code is like building with LEGO — it might be tricky at first, but with patience and creativity, you can build something amazing.  <br><br>📚 I'm currently learning & building with : <br>- Mobile Development with Flutter & Dart<br>- Web Development with Laravel & Bootstrap Framework<br>- PHP, HTML, CSS, and JavaScript<br>- API Testing & Integration using Postman & Ngrok<br>- How to write clean and maintainable code<br>🎯 Goals: <br>- Build complete cross-platform mobile and web applications<br>- Improve my problem-solving and system architecture skills<br>- Collaborate on open-source projects</p>
 
 ###
 
@@ -16,17 +16,25 @@
 ###
 
 <div align="left">
+  <img src="https://jsdelivr.net" height="40" alt="flutter logo"  />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="dart logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
+  <img src="https://jsdelivr.net" height="40" alt="postman logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
+  <img src="https://jsdelivr.net" height="40" alt="ngrok logo"  />
 </div>
 
 ###
